@@ -1,0 +1,4 @@
+strategy,tp,fp,net_value_inr
+none,23,12,21140
+class_weight_balanced,50,84,17000
+smote,49,82,16820

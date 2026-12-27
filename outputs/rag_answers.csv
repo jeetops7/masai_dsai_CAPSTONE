@@ -1,0 +1,81 @@
+strategy,k,threshold,question_id,gold_article_id,top_article_id,top_similarity,result,answer
+article,3,0.3,Q01,K01,K01,0.2301,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q02,K01,K06,0.2535,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q03,K02,K02,0.2988,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q04,K02,K02,0.4472,correct_answers,Postpaid plans roll over up to 50 GB of unused data to the next cycle.
+article,3,0.3,Q05,K03,K03,0.375,correct_answers,A faulty router is replaced free of charge within 30 days of installation.
+article,3,0.3,Q06,K03,K03,0.2372,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q07,K04,K03,0.1581,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q08,K04,K14,0.2106,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q09,K05,K05,0.3162,correct_answers,Customer support is available from 8 AM to 10 PM every day.
+article,3,0.3,Q10,K05,K01,0.2572,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q11,K06,K06,0.4677,correct_answers,International roaming can be activated from the app up to 24 hours before travel.
+article,3,0.3,Q12,K06,K06,0.3086,correct_answers,Packs start at INR 649 for 10 days.
+article,3,0.3,Q13,K07,K07,0.3858,correct_answers,A lost or damaged SIM is replaced for INR 100 after identity verification.
+article,3,0.3,Q14,K07,K07,0.6299,correct_answers,The new SIM is activated within 4 hours of verification.
+article,3,0.3,Q15,K08,K08,0.4375,correct_answers,Month to month contracts can be cancelled without a penalty.
+article,3,0.3,Q16,K08,K08,0.433,correct_answers,"One year and two year contracts carry an early closure fee of INR 1,500."
+article,3,0.3,Q17,K08,K13,0.2402,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q18,K09,K11,0.3273,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q19,K09,K09,0.4056,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q20,K10,K10,0.3062,correct_answers,A late fee of INR 100 applies after the due date.
+article,3,0.3,Q21,K11,K04,0.441,correct_answers,"If the fibre connection is down for more than 24 hours, a credit of INR 40 per day of outage is added to the next bill."
+article,3,0.3,Q22,K12,K12,0.3651,correct_answers,Port out requests are processed in 3 working days.
+article,3,0.3,Q23,K13,K04,0.402,correct_answers,A fibre connection can be moved to a new address in the same city for INR 500.
+article,3,0.3,Q24,K14,K14,0.3714,correct_answers,"If the measured fibre speed stays below 80 percent of the plan speed for 3 consecutive days, a technician is assigned free of charge."
+article,3,0.3,Q25,K15,K15,0.527,correct_answers,Adding a second mobile connection to a postpaid account gives a discount of INR 100 per month.
+article,3,0.3,Q26,K16,K16,0.378,correct_answers,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+article,3,0.3,Q27,K10,K10,0.3062,correct_answers,The statement can be viewed in the app for the last 12 months.
+article,3,0.3,Q28,K11,K11,0.3858,correct_answers,Outages caused inside the customer premises are not eligible.
+article,3,0.3,Q29,K12,K12,0.4743,correct_answers,A porting code is sent by SMS to the registered number.
+article,3,0.3,Q30,K04,K11,0.189,over_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q31,,K08,0.1581,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q32,,K11,0.1336,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q33,,K14,0.2144,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q34,,K15,0.2108,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q35,,K16,0.375,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q36,,K15,0.2722,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q37,,K13,0.1132,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q38,,K10,0.1179,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q39,,K15,0.2722,correct_refusals,I don't have the information. Please contact support.
+article,3,0.3,Q40,,K09,0.1839,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q01,K01,K01,0.239,over_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q02,K01,K16,0.2697,wrong_answers,The plan is / amount is reversed in 5 working days.
+window,3,0.15,Q03,K02,K02,0.3223,wrong_answers,One / Postpaid plans roll over up to 50 GB of unused data to the next cycle.
+window,3,0.15,Q04,K02,K02,0.5,correct_answers,Postpaid plans roll over up to 50 GB of unused data to the next cycle.
+window,3,0.15,Q05,K03,K03,0.5,correct_answers,A faulty router is replaced free of charge within 30 days of installation.
+window,3,0.15,Q06,K03,K03,0.3162,wrong_answers,After 30 days the replacement fee is / The bill is generated on the first of every month and is due in 15 days.
+window,3,0.15,Q07,K04,K04,0.169,over_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q08,K04,K08,0.3145,wrong_answers,"One year and two year contracts carry an early closure fee / If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+window,3,0.15,Q09,K05,K05,0.2801,correct_answers,Customer support is available from 8 AM to 10 PM every day.
+window,3,0.15,Q10,K05,K01,0.4009,correct_answers,The app chat stays open all day and
+window,3,0.15,Q11,K06,K06,0.4564,correct_answers,International roaming can be activated from the app up to 24 hours before travel.
+window,3,0.15,Q12,K06,K06,0.4082,correct_answers,10 days.
+window,3,0.15,Q13,K07,K07,0.375,correct_answers,A lost or damaged SIM is replaced for INR 100 after identity verification.
+window,3,0.15,Q14,K07,K07,0.6556,correct_answers,The new SIM is activated within 4 hours of verification.
+window,3,0.15,Q15,K08,K08,0.5145,correct_answers,Month to month contracts can be cancelled without a penalty.
+window,3,0.15,Q16,K08,K08,0.6794,correct_answers,"year and two year contracts carry an early closure fee of INR 1,500."
+window,3,0.15,Q17,K08,K13,0.2462,over_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q18,K09,K11,0.5,over_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q19,K09,K09,0.4009,over_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q20,K10,K10,0.4743,wrong_answers,A late fee of / a discount of INR 100 per month.
+window,3,0.15,Q21,K11,K11,0.5051,wrong_answers,"If the fibre connection is down for more than 24 hours, a credit of INR 40 per day of outage / A duplicate charge is refunded within 7 working days to the original payment method."
+window,3,0.15,Q22,K12,K12,0.297,correct_answers,Port out requests are processed in 3 working days.
+window,3,0.15,Q23,K13,K04,0.415,wrong_answers,Raise the request within 30 days / A fibre connection can be moved to a new address in the same city for INR 500.
+window,3,0.15,Q24,K14,K13,0.402,correct_answers,"If the measured fibre speed stays below 80 percent of the plan speed for 3 consecutive days, a technician is"
+window,3,0.15,Q25,K15,K15,0.559,correct_answers,Adding a second mobile connection to a postpaid account gives a discount of INR 100 per month.
+window,3,0.15,Q26,K16,K16,0.4558,correct_answers,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+window,3,0.15,Q27,K10,K10,0.433,correct_answers,The statement can be viewed in the app for the last 12 months.
+window,3,0.15,Q28,K11,K11,0.4714,correct_answers,Outages caused inside the customer premises are not eligible.
+window,3,0.15,Q29,K12,K12,0.6124,correct_answers,A porting code is sent by SMS to the registered number.
+window,3,0.15,Q30,K04,K11,0.2887,over_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q31,,K08,0.2481,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q32,,K05,0.2132,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q33,,K14,0.3086,wrong_answers,"the plan speed for 3 consecutive days, a technician is assigned free of charge."
+window,3,0.15,Q34,,K15,0.2236,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q35,,K16,0.4523,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q36,,K15,0.3482,wrong_answers,Customers on autopay receive a discount of INR 50 each month on fibre plans.
+window,3,0.15,Q37,,K13,0.1491,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q38,,K10,0.1826,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q39,,K11,0.3333,correct_refusals,I don't have the information. Please contact support.
+window,3,0.15,Q40,,K09,0.202,correct_refusals,I don't have the information. Please contact support.
